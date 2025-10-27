@@ -1,0 +1,68 @@
+# -------------------------------
+# Python / Flask App .gitignore
+# -------------------------------
+
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual environment
+venv/
+env/
+.venv/
+
+# Flask instance folder (contains config, uploads, etc.)
+instance/
+uploads/
+static/uploads/
+
+# Environment variables
+.env
+.env.*
+
+# Pytest / Coverage / Test cache
+.pytest_cache/
+.coverage
+htmlcov/
+.tox/
+nosetests.xml
+coverage.xml
+
+# IDE / Editor files
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Logs
+*.log
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Jupyter Notebook checkpoints
+.ipynb_checkpoints
+
+# Temporary or backup files
+*.bak
+*.tmp
+
+# Dataset or model files (optional)
+data/
+datasets/
+models/
+*.h5
+*.pkl
+*.pt
+*.joblib
+
+# Build and distribution folders
+build/
+dist/
+*.egg-info/
+.eggs/
+
+# Cache
+.cache/
